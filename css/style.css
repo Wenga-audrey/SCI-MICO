@@ -210,6 +210,7 @@ h3 { font-size: clamp(23px, 2.2vw, 30px); }
 .breadcrumb a { color: #efaa96; }
 
 .grid { display: grid; gap: 20px; }
+.grid > * { min-width: 0; }
 .grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -396,6 +397,7 @@ h3 { font-size: clamp(23px, 2.2vw, 30px); }
   .hero-grid { grid-template-columns: 1fr; }
   .hero-card { display: none; }
   .grid--4, .method-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .grid--3 { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .method:nth-child(2) { border-right: 0; }
   .method:nth-child(3), .method:nth-child(4) { border-top: 1px solid var(--line); }
   .service-row, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -403,7 +405,7 @@ h3 { font-size: clamp(23px, 2.2vw, 30px); }
   .footer-brand { grid-column: 1 / -1; }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   :root { --header: 72px; }
   .brand img { height: 52px; }
   .nav-toggle {
